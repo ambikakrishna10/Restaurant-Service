@@ -48,7 +48,7 @@ public class FoodItemsController {
 		return fooditemsRepo.save(FoodItemsFromDb);
 	}
 
-	@DeleteMapping
+	@DeleteMapping("/deleteFoodItems/{id}")
 	String deleteFoodItems(@PathVariable Integer id) {
 		fooditemsRepo.deleteById(id);
 		return "Successfully deleted food items form foodItems Id: " + id;
